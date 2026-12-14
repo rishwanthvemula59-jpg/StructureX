@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-workspace: #0B1016;
+    --bg-secondary: #111820;
+    --bg-sidebar: #141C25;
+    --bg-elevated: #1A2430;
+    --border-subtle: #283544;
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+    --text-muted: #64748B;
+    --accent-primary: #3B82F6;
+
+    --eng-tension: #38BDF8;
+    --eng-compression: #EF6262;
+    --eng-force: #F5B942;
+    --eng-support: #34D399;
+    --eng-neutral: #A8B5C4;
+    --eng-instability: #EF4444;
+    --eng-selected: #60A5FA;
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-workspace);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek engineering scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1016;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #283544;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B4E63;
+}
